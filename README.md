@@ -12,7 +12,6 @@ The project strictly follows **SOLID design principles**.
 - Multilingual Commentary: The match prints live updates to the screen, supporting multiple languages like English and Hindi.
 - Live Match Simulation: The simulator automatically starts the game, loops through the players to perform actions, and runs a n-goal simulation loop (where n is determined randomly).
 - Automatic Scoreboard: The system tracks goals for both teams, displays the final score line, and automatically figures out the winner or a draw.
----
 
 ## Installation & Setup
 
