@@ -1,0 +1,1 @@
+{"version":3,"file":"HindiCommentary.js","sourceRoot":"","sources":["../../src/models/HindiCommentary.ts"],"names":[],"mappings":"AAEA,MAAM,OAAO,eAAe;IAExB,UAAU,CAAC,OAAc;QAErB,OAAO,CAAC,GAAG,CAAC,wBAAwB,OAAO,EAAE,CAAC,CAAC;IACnD,CAAC;IACD,YAAY,CAAC,QAAgB;QACzB,IAAI,CAAC,UAAU,CAAC,IAAI,QAAQ,yGAAyG,CAAC,CAAC;IAC3I,CAAC;CACJ"}

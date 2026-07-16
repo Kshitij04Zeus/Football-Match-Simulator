@@ -1,0 +1,1 @@
+{"version":3,"file":"EnglishCommentary.js","sourceRoot":"","sources":["../../src/models/EnglishCommentary.ts"],"names":[],"mappings":"AAEA,MAAM,OAAO,iBAAiB;IAE1B,UAAU,CAAC,OAAc;QAErB,OAAO,CAAC,GAAG,CAAC,qBAAqB,OAAO,EAAE,CAAC,CAAC;IAChD,CAAC;IACD,YAAY,CAAC,QAAgB;QACzB,IAAI,CAAC,UAAU,CAAC,GAAG,QAAQ,sBAAsB,CAAC,CAAC;IACvD,CAAC;CACJ"}

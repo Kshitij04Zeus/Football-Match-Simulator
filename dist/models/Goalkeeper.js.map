@@ -1,0 +1,1 @@
+{"version":3,"file":"Goalkeeper.js","sourceRoot":"","sources":["../../src/models/Goalkeeper.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,MAAM,EAAE,MAAM,aAAa,CAAC;AACrC,MAAM,OAAO,UAAW,SAAQ,MAAM;IAElC,YAAY,IAAW;QAEnB,KAAK,CAAC,IAAI,CAAC,CAAC;IAChB,CAAC;IACD,aAAa,CAAC,QAAe;QAEzB,OAAO,CAAC,GAAG,CAAC,IAAI,QAAQ,KAAK,IAAI,CAAC,IAAI,iBAAiB,CAAC,CAAC;IAC7D,CAAC;CACJ"}

@@ -1,0 +1,1 @@
+{"version":3,"file":"BicycleKick.js","sourceRoot":"","sources":["../../src/models/BicycleKick.ts"],"names":[],"mappings":"AAEA,MAAM,OAAO,WAAW;IAEpB,IAAI,GAAC,cAAc,CAAC;IACpB,WAAW,CAAC,UAAkB,EAAE,QAAgB;QAC5C,OAAO,CAAC,GAAG,CAAC,IAAI,QAAQ,KAAK,UAAU,6BAA6B,CAAC,CAAC;IAC1E,CAAC;CACJ"}

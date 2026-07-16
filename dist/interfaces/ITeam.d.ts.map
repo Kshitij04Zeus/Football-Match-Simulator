@@ -1,0 +1,1 @@
+{"version":3,"file":"ITeam.d.ts","sourceRoot":"","sources":["../../src/interfaces/ITeam.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,OAAO,EAAE,MAAM,cAAc,CAAC;AAC5C,MAAM,WAAW,KAAK;IAClB,IAAI,EAAE,MAAM,CAAC;IACb,OAAO,EAAE,OAAO,EAAE,CAAC;IACnB,SAAS,CAAC,MAAM,EAAE,OAAO,GAAG,OAAO,CAAC;IACpC,UAAU,IAAI,OAAO,EAAE,CAAC;CAC3B"}

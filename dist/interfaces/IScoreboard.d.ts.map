@@ -1,0 +1,1 @@
+{"version":3,"file":"IScoreboard.d.ts","sourceRoot":"","sources":["../../src/interfaces/IScoreboard.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,KAAK,EAAE,MAAM,YAAY,CAAC;AACxC,MAAM,WAAW,WAAW;IACxB,IAAI,CAAC,IAAI,EAAE,KAAK,GAAG,IAAI,CAAC;IACxB,YAAY,IAAI,IAAI,CAAC;IACrB,SAAS,IAAI,MAAM,CAAC;CACvB"}
