@@ -35,7 +35,7 @@ To run the simulator:
    npm run dev
    ```
 
-## 💻 Sample Output Demo
+## Sample Output Demo
 
 When the runtime initialization fires up, the output engine will print live simulation blocks directly into your console:
 
