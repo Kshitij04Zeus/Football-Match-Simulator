@@ -2,7 +2,7 @@
 
 A highly extensible, object-oriented Football Match Simulator built with TypeScript. The engine simulates realistic football matches, unique player abilities, scoreboard, and live commentary.
 
-The project strictly follows **SOLID design principles**.
+The project strictly follows **SOLID design principles** and **OOPS Principles**.
 
 
 ## Key Features
