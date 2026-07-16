@@ -26,18 +26,18 @@ Ensure you have [Node.js](https://nodejs.org) (v18+) installed on your machine.
 
 ### Running the Simulator
 To run the simulator:
-1. Run the following command:
+1. Compile the Typescript source code
    ```bash
    npm run build
    ```
-2. Then run:
+2. Execute the compiled Javascript production environment:
    ```bash
    npm run dev
    ```
 
 ## Sample Output Demo
 
-When the runtime initialization fires up, the output engine will print live simulation blocks directly into your console:
+During runtime, the output engine will print the live simulation directly into your console:
 
 ```text
 Commentator says: Barcelona VS Real Madrid has started.
